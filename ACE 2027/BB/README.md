@@ -1,9 +1,9 @@
-# BIMU — IMU ESP32 + LSM6DSV16BXTR
+# Big Brain
 
 Petit module qui gère tout l'exo squelette conçu autour d'un `ESP32`. Il gère entre autre la communication entre les différents modules comme les les BIMU, le BMS et les moteurs
 
 ## Objectif
-* Basé sur unesp-32-S3(numéro digikey: 1965-ESP32-S3-WROOM-1U-N16R8CT-ND)
+* Basé sur un esp-32-S3(numéro digikey: 1965-ESP32-S3-WROOM-1U-N16R8CT-ND)
 * Communication CAN avec le reste de l'exosquelette
 * Consommation minimale
 * Taille minimale  minimale(5 cm par 5 cm)
