@@ -254,7 +254,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -503,7 +503,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BIMU_V_1.kicad_pro",
+    "filename": "BB_V1_0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -748,30 +748,26 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BIMU_V_1.kicad_sch",
-        "name": "BIMU_V_1",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "filename": "BB_V1_0.kicad_sch",
+        "name": "BB_V1_0",
+        "uuid": "abeb93ed-b9ef-4503-99a7-3fce380ff294"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H1-2,C16-18,C21-22,C24-25,#FLG203-204,R57-58,R60,R62-64,R117-118,R213-216,J2,J205-207,#PWR21,#PWR28-29,#PWR31-32,#PWR35,#PWR40,#PWR42-43,#PWR45,#PWR219,#PWR226-231,U1",
     "variants": []
   },
   "sheets": [
     [
       "abeb93ed-b9ef-4503-99a7-3fce380ff294",
-      "Root"
-    ],
-    [
-      "6937e765-eead-4ea7-ba07-6590a34338ab",
-      "Alimentation"
+      "BB_V1_0"
     ],
     [
       "8f76bfd3-393f-4bde-9261-417b092e4508",
       "Controle"
     ],
     [
-      "fb2c5cc6-e994-4380-96ca-0af61efa0b8a",
-      "Capteur"
+      "6937e765-eead-4ea7-ba07-6590a34338ab",
+      "Alimentation"
     ]
   ],
   "text_variables": {},

@@ -44,7 +44,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
 					(page "4")
 				)
@@ -90,7 +90,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
 					(page "2")
 				)
@@ -136,7 +136,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
 					(page "3")
 				)

@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "abeb93ed-b9ef-4503-99a7-3fce380ff294")
 	(paper "A5")
+	(title_block
+		(rev "V1.0")
+		(company "Biogenius")
+		(comment 1 "Fait par Josserand-Pierre Gay")
+	)
 	(lib_symbols)
 	(sheet
 		(at 17.78 17.78)
@@ -44,7 +49,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
 					(page "4")
 				)
@@ -90,55 +95,9 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 17.78 99.06)
-		(size 52.07 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "fb2c5cc6-e994-4380-96ca-0af61efa0b8a")
-		(property "Sheetname" "Capteur"
-			(at 17.78 98.3484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Capteur.kicad_sch"
-			(at 17.78 127.5846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "BIMU_V_1"
-				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294"
-					(page "3")
 				)
 			)
 		)

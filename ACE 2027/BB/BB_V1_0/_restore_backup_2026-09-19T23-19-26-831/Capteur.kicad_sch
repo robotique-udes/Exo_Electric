@@ -1300,7 +1300,7 @@
 			(uuid "20197973-6b38-47cf-a4d9-4e2b50ee9576")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "U301")
 					(unit 1)
@@ -1390,7 +1390,7 @@
 			(uuid "0d675ded-0c92-46d2-9053-edf71b8a9016")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "C301")
 					(unit 1)
@@ -1480,7 +1480,7 @@
 			(uuid "9bc38e9a-8f35-4ec0-a0b1-ad83ca201574")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "C302")
 					(unit 1)
@@ -1558,7 +1558,7 @@
 			(uuid "1907d873-a5fd-4e89-bfa6-13638eac0b61")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0304")
 					(unit 1)
@@ -1636,7 +1636,7 @@
 			(uuid "a001438c-f901-424a-8e20-8592ed614a3b")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0301")
 					(unit 1)
@@ -1714,7 +1714,7 @@
 			(uuid "30ff794b-f528-4c8c-b4e2-1173433e3a37")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0305")
 					(unit 1)
@@ -1792,7 +1792,7 @@
 			(uuid "b1752828-0767-44e8-b7f2-5742e1dec026")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0302")
 					(unit 1)
@@ -1870,7 +1870,7 @@
 			(uuid "fece5fab-cd47-475e-aa0a-cfe57fa919d0")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0306")
 					(unit 1)
@@ -1948,7 +1948,7 @@
 			(uuid "559a472f-85c4-4307-a756-61c4442ccf76")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/fb2c5cc6-e994-4380-96ca-0af61efa0b8a"
 					(reference "#PWR0303")
 					(unit 1)

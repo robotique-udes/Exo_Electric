@@ -502,7 +502,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BIMU_V_1.kicad_pro",
+    "filename": "BB_V1_0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -540,7 +540,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "BIMU_V_1.step",
+      "step": "BB_V1_0.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -748,8 +748,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BIMU_V_1.kicad_sch",
-        "name": "BIMU_V_1",
+        "filename": "BB_V1_0.kicad_sch",
+        "name": "BB_V1_0",
         "uuid": "abeb93ed-b9ef-4503-99a7-3fce380ff294"
       }
     ],

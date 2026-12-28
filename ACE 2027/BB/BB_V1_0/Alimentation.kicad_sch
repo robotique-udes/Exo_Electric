@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "b9f9d5f5-b6f7-4b30-b419-fb6d3da99e85")
 	(paper "A3")
+	(title_block
+		(rev "V1.0")
+		(company "Biogenius")
+		(comment 1 "Fait par Josserand-Pierre Gay")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
@@ -1999,7 +2004,7 @@
 			(uuid "c1834b56-e0e8-43b9-a02b-c9a4b3f6b8ff")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0104")
 					(unit 1)
@@ -2008,6 +2013,82 @@
 			(project "Alimentation"
 				(path "/b9f9d5f5-b6f7-4b30-b419-fb6d3da99e85"
 					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 220.98 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "0fcca7d8-a22f-472e-8e1a-6617ca5e574a")
+		(property "Reference" "H1"
+			(at 223.52 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 223.52 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "BB_V1_0"
+				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -2081,7 +2162,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "H102")
 					(unit 1)
@@ -2179,7 +2260,7 @@
 			(uuid "4835a31a-31af-49e1-bb59-3ca86a6af24d")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "C103")
 					(unit 1)
@@ -2281,7 +2362,7 @@
 			(uuid "3ad79328-76e8-4f9e-93ff-dae981ecaef3")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "D103")
 					(unit 1)
@@ -2365,7 +2446,7 @@
 			(uuid "54dac208-28b1-4ab1-9123-e9ffc1d8a609")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0107")
 					(unit 1)
@@ -2466,7 +2547,7 @@
 			(uuid "241f3eac-65e5-49d5-ae6d-aff7fd24e23b")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "U101")
 					(unit 1)
@@ -2549,7 +2630,7 @@
 			(uuid "e3069189-4df6-4c3a-9769-8f2c7b347301")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0102")
 					(unit 1)
@@ -2633,7 +2714,7 @@
 			(uuid "f962ab70-30a8-42e7-9493-0d3ec04295ec")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0101")
 					(unit 1)
@@ -2716,7 +2797,7 @@
 			(uuid "73ec7489-1437-4f12-b7b2-576b7ed24a0b")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0105")
 					(unit 1)
@@ -2814,7 +2895,7 @@
 			(uuid "c51a5bc6-6120-4de5-95b5-37defc5f9c4c")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "C102")
 					(unit 1)
@@ -2897,7 +2978,7 @@
 			(uuid "ec4f3d4d-a29f-46f6-9a36-e3ff28ef82fd")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0103")
 					(unit 1)
@@ -2979,7 +3060,7 @@
 			(uuid "159a2bbd-b0f3-4eca-8cf2-9ec6db217645")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "TP101")
 					(unit 1)
@@ -3081,7 +3162,7 @@
 			(uuid "6ae072a8-8197-475a-8953-9502effaec74")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "D102")
 					(unit 1)
@@ -3180,7 +3261,7 @@
 			(uuid "c3f86a3d-bcf1-418c-815c-e58238fdcd9d")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "R101")
 					(unit 1)
@@ -3264,7 +3345,7 @@
 			(uuid "6f93c2a8-43cf-408a-b1d5-451d4c4b7501")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0109")
 					(unit 1)
@@ -3348,7 +3429,7 @@
 			(uuid "d7ebf6a6-9e5b-4bfa-8b7f-cc3dfa985e4e")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0106")
 					(unit 1)
@@ -3357,6 +3438,82 @@
 			(project ""
 				(path "/b9f9d5f5-b6f7-4b30-b419-fb6d3da99e85"
 					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 220.98 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "bd128c2a-38d8-4260-8b26-8be33df51362")
+		(property "Reference" "H2"
+			(at 223.52 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 223.52 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580"
+			(at 220.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 220.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "BB_V1_0"
+				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -3430,7 +3587,7 @@
 			)
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "H101")
 					(unit 1)
@@ -3514,7 +3671,7 @@
 			(uuid "a555bd60-b122-429d-8ff7-376a40ce225c")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0108")
 					(unit 1)
@@ -3613,7 +3770,7 @@
 			(uuid "1f3ee1b5-1693-45e2-af69-ee5f02f0e4b1")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "C104")
 					(unit 1)
@@ -3697,7 +3854,7 @@
 			(uuid "996ca6fa-6e7a-40ff-9ea4-a41db04c0865")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0111")
 					(unit 1)
@@ -3781,7 +3938,7 @@
 			(uuid "99281904-ced6-4f8f-a88b-ae8f34984aa0")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "TP103")
 					(unit 1)
@@ -3865,7 +4022,7 @@
 			(uuid "dabd21a7-56fb-4f6b-b422-7b4440e60bff")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "#PWR0110")
 					(unit 1)
@@ -3976,7 +4133,7 @@
 			(uuid "b8c0810f-8c71-4433-8931-6f922c6a072e")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "D101")
 					(unit 1)
@@ -4054,7 +4211,7 @@
 			(uuid "c8894434-c059-4ec5-917b-e400a6a3050c")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "TP102")
 					(unit 1)
@@ -4152,7 +4309,7 @@
 			(uuid "74916ed2-e974-4b2e-b065-340522bf3217")
 		)
 		(instances
-			(project "BIMU_V_1"
+			(project "BB_V1_0"
 				(path "/abeb93ed-b9ef-4503-99a7-3fce380ff294/6937e765-eead-4ea7-ba07-6590a34338ab"
 					(reference "C101")
 					(unit 1)
