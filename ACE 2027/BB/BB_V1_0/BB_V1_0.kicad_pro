@@ -552,8 +552,8 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
-      "sort_order": 0
+      "method": 1,
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -695,6 +695,78 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Projet Prealable",
+          "name": "Projet Prealable",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Remarque",
+          "name": "Remarque",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Remarque #1",
+          "name": "Remarque #1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Remarque #2",
+          "name": "Remarque #2",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Cost",
+          "name": "Cost",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part Number",
+          "name": "Manufacturer Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ValeurV",
+          "name": "ValeurV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage Rating",
+          "name": "Voltage Rating",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mfg #1",
+          "name": "Mfg #1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "No Digikey",
+          "name": "No Digikey",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Projet",
+          "name": "Projet",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -753,7 +825,7 @@
         "uuid": "abeb93ed-b9ef-4503-99a7-3fce380ff294"
       }
     ],
-    "used_designators": "U1,#PWR21,#PWR28-29,#PWR31-32,#PWR35,#PWR40,#PWR42-43,#PWR45,#PWR209,#PWR219,#PWR226-231,#PWR234-237,J2,J205-207,R57-64,R117-118,R213-216,#FLG203-204,C16-18,C21-22,C24-25,H1-2",
+    "used_designators": "SW201-202,U1,U101,U201-203,U401,#PWR21,#PWR28-29,#PWR31-32,#PWR35,#PWR40,#PWR42-43,#PWR45,#PWR101-114,#PWR201-244,#PWR401-414,J2,J201-207,TP101-103,TP201-202,TP401-403,R57-64,R101,R117-118,R201-223,R401,#FLG201-204,D101-105,D201-203,D401-405,C16-18,C21-22,C24-25,C101-104,C201-215,C401-404,H1-2,H101-104,H401-404",
     "variants": []
   },
   "sheets": [
@@ -762,12 +834,12 @@
       "BB_V1_0"
     ],
     [
-      "8f76bfd3-393f-4bde-9261-417b092e4508",
-      "Controle"
-    ],
-    [
       "6937e765-eead-4ea7-ba07-6590a34338ab",
       "Alimentation"
+    ],
+    [
+      "8f76bfd3-393f-4bde-9261-417b092e4508",
+      "Controle"
     ]
   ],
   "text_variables": {},
