@@ -834,12 +834,12 @@
       "BB_V1_0"
     ],
     [
-      "6937e765-eead-4ea7-ba07-6590a34338ab",
-      "Alimentation"
-    ],
-    [
       "8f76bfd3-393f-4bde-9261-417b092e4508",
       "Controle"
+    ],
+    [
+      "6937e765-eead-4ea7-ba07-6590a34338ab",
+      "Alimentation"
     ]
   ],
   "text_variables": {},
